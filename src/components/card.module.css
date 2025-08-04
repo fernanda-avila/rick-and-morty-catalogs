@@ -1,0 +1,129 @@
+
+.card {
+  background: #1a1a1a;
+  border-radius: 12px;
+  padding: 20px;
+  width: 280px;
+  margin: 30px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+  transition: transform 0.3s ease;
+  border: 1px solid #333;
+  color: white;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.5);
+}
+
+.cardContent {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+}
+
+.card h2 {
+  color: #42b4ca;
+  margin: 0;
+  font-size: 1.4rem;
+  text-align: center;
+}
+
+.characterImage {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid #42b4ca;
+  box-shadow: 0 0 15px rgba(66, 180, 202, 0.4);
+}
+
+
+.carousel {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  margin: 10px 0;
+}
+
+.navButton {
+  background: transparent;
+  color: #42b4ca;
+  border: none;
+  border-radius: 50%;
+  width: 30px;
+  height: 30px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.navButton:hover {
+background-color: transparent;
+
+  color: #42b4ca;
+  transform: scale(1.1);
+}
+
+.slide {
+  flex: 1;
+  text-align: center;
+  padding: 0 10px;
+  min-height: 60px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.slideLabel {
+  color: #f0db4f;
+  font-size: 0.9rem;
+  margin-bottom: 5px;
+}
+
+.slideContent {
+  margin: 0;
+  font-size: 1rem;
+  color: #eee;
+}
+
+
+.dots {
+  display: flex;
+  gap: 8px;
+  margin-top: 10px;
+}
+
+.dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: #444;
+  border: none;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  padding: 0;
+}
+
+.activeDot {
+  background: #42b4ca;
+  transform: scale(1.2);
+}
+
+
+.alive {
+  border-top: 4px solid #55cc44;
+}
+
+.dead {
+  border-top: 4px solid #d63d2e;
+}
+
+.unknown {
+  border-top: 4px solid #9e9e9e;
+}
